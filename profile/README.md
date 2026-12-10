@@ -2,8 +2,6 @@
 
 <img src="https://modcrawl.github.io/readme/banner.png" alt="modcrawl banner" />
 
-# modcrawl
-
 Detect, inspect, and analyze Minecraft mods and plugins from JAR files.
 
 [Website](https://modcrawl.github.io) · [Commands](https://modcrawl.github.io/docs/commands) · [Guides](https://modcrawl.github.io/docs/client-side-mods) · [Rust](https://modcrawl.github.io/docs/rust) · [TypeScript](https://modcrawl.github.io/docs/typescript)
