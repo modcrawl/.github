@@ -64,4 +64,4 @@ Prebuilt binaries for Windows, Linux and macOS are on the [releases page](https:
 
 The CLI, Rust library and npm package live in [SirCesarium/modcrawl](https://github.com/SirCesarium/modcrawl). Documentation is at [modcrawl.github.io](https://modcrawl.github.io).
 
-Released under the MIT license.
+Released under the [MIT license](https://github.com/SirCesarium/modcrawl/blob/main/LICENSE).
